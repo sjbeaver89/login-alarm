@@ -8,10 +8,11 @@ A beginner Python project that reads a login log, counts failed logins for each 
 - 🔴 ALERT 203.0.113.50 5 failed logins
 - 🟢 OK 10.0.0.23 1 failed logins
 - 🟡 WATCH 10.0.0.31 2 failed logins
+- - 🚨 BREACH: 203.0.113.50 got into mlopez after 5 failures
 
 ## What it misses
 - Slow password spraying, which stays under the limit
-- Whether the attacker eventually got in
+
 
 ## Next steps
 - Catch password spraying
